@@ -1,0 +1,53 @@
+# Node.js
+node_modules/
+dist/
+dist-ssr/
+build/
+*.local
+
+# Python virtual environments
+venv/
+venv311/
+.venv/
+app/venv/
+app/venv311/
+
+# Python cache
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Sensitive files and generated data
+*.pem
+*.key
+*.db
+*.sqlite3
+*.csv
+*.xlsx
+*.pkl
+*.joblib
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# IDE
+.vscode/
+.idea/
+.DS_Store
+
+# Temporary files
+*.bak
+*.tmp
+
+# Frontend nested Git backup
+final-project-clean/.git_backup/
